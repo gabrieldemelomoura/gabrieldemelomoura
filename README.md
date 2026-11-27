@@ -53,6 +53,18 @@ Sou desenvolvedor focado na construção de aplicações eficientes e bem estrut
 </p>
 
 ---
+
+### 📊 Estatísticas de Tecnologias
+
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrieldemelomoura&layout=compact&langs_count=6&custom_title=Tecnologias&theme=tokyonight&bg_color=161B22&title_color=5D9CEC&text_color=FFFFFF&border_color=5D3FD3"
+    height="200"
+    alt="Estatísticas de linguagens mais utilizadas"
+  />
+</div>
+
+---
 ### 🎯 Foco Atual & Aprendizado
 
 ```javascript
@@ -62,3 +74,5 @@ const gabriel = {
   proximosPassos: ["R", "Pandas", "NumPy", "Power Bi", "AWS", "Cloud"],
   interesses: ["Ciência de dados"]
 };
+
+
