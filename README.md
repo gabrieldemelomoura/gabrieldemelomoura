@@ -57,16 +57,7 @@ Sou desenvolvedor focado na construção de aplicações eficientes e bem estrut
 ### 📊 Estatísticas e Tecnologias
 
 <div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=gabrieldemelomoura&show_icons=true&theme=tokyonight&bg_color=161B22&title_color=5D9CEC&text_color=FFFFFF&icon_color=5D3FD3&border_color=5D3FD3&include_all_commits=true"
-    height="180"
-    alt="Estatísticas do GitHub"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrieldemelomoura&layout=compact&langs_count=6&custom_title=Tecnologias&theme=tokyonight&bg_color=161B22&title_color=5D9CEC&text_color=FFFFFF&border_color=5D3FD3"
-    height="180"
-    alt="Estatísticas de linguagens mais utilizadas"
-  />
+  <img src="./github-metrics.svg" width="90%" alt="GitHub Metrics"/>
 </div>
 
 ---
