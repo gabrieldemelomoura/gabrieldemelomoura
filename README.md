@@ -54,10 +54,14 @@ Sou desenvolvedor focado na construção de aplicações eficientes e bem estrut
 
 ---
 
-### 📊 Estatísticas e Tecnologias
+### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="./github-metrics.svg" width="90%" alt="GitHub Metrics"/>
+  <img
+    src="./github-metrics.svg"
+    width="70%"
+    alt="GitHub Metrics"
+  />
 </div>
 
 ---
