@@ -11,9 +11,6 @@
     <a href="mailto:melomouragabriel008@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
-    <a href="https://github.com/gabrieldemelomoura">
-      <img src="https://img.shields.io/badge/GitHub-101010?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
   </p>
 </div>
 
