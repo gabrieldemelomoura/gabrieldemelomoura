@@ -31,7 +31,8 @@ Sou desenvolvedor focado na construção de aplicações eficientes e bem estrut
 
 **Frontend**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="Tech Stack" />
+  <img src="https://cdn.simpleicons.org/ejs/B4CA65" width="48" height="48" alt="EJS" />
 </p>
 
 **Backend and test**
