@@ -18,7 +18,9 @@
 
 ### 👨‍💻 Sobre Mim
 
-Sou desenvolvedor focado na construção de aplicações eficientes e bem estruturadas, combinando sólida base em **lógica de programação**, **modelagem de bancos de dados relacionais** e **qualidade de software**.
+Hi, welcome to my profile!
+
+My name is Gabriel, and I'm a Systems Developer focused on building efficient, well-structured applications. I combine a solid foundation in **programming logic**, **relational database modeling**, and **software quality** to develop reliable and practical solutions.
 
 * 🎓 **Formação:** Sistemas de Informação (UNOESTE) | Análise e Desenvolvimento de Sistemas (SENAI)
 * 🚀 **Foco de Atuação:** Ciência de dados e DevOps
