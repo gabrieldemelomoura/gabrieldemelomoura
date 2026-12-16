@@ -39,7 +39,7 @@ My name is Gabriel, and I'm a Systems Developer focused on building efficient, w
 
 **Backend and test**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,py,nodejs,cypress" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,nodejs,cypress" alt="Tech Stack" />
 </p>
 
 **Database and analysis**
