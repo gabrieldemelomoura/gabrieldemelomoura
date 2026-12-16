@@ -1,78 +1,112 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=5D3FD3&height=180&section=header&text=Gabriel%20de%20Melo%20Moura&fontSize=42&fontColor=ffffff&animation=twinkling" width="100%" alt="Header Banner" />
 
-  
+# Hi! I'm Gabriel de Melo Moura
 
- <h3>💻 Sistemas de Informação | Aspiring Data Scientist & Data Analyst</h3>
-  <p>
-    <a href="https://www.linkedin.com/in/gabriel-de-melo-moura-358451275">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:melomouragabriel008@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
-  </p>
+### 💻 Information Systems Student | Aspiring Software Engineer & Backend Developer
+
+🇧🇷 Brazil
+
+I'm a Systems Developer interested in building efficient, scalable, and well-structured applications. I focus on **backend development**, **programming logic**, **relational database modeling**, and **software quality**, always looking to improve my technical skills and build practical solutions.
+
+---
+
+## 🎓 About Me
+
+- **Education:** Information Systems at UNOESTE | Systems Analysis and Development at SENAI
+- **Main Focus:** Software Engineering and Backend Development
+- **Best Practices:** Git version control, clean code, MVC architecture, and relational database modeling
+
+---
+
+## 🌐 Where to find me
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-de-melo-moura-358451275)
+[![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:melomouragabriel008@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabrieldemelomoura)
+
+---
+
+## 🧠 What I Do
+
+- ⚙️ Backend Development
+- 💻 Software Development and Programming Logic
+- 🗄️ Relational Database Modeling
+- 🏗️ Software Architecture and MVC
+- 🧪 Software Testing and Quality
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black)
+
+### Backend & Programming
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+
+### Database
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Testing
+
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
+
+### DevOps & Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### Data Analysis
+
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="left">
+  <img src="./github-metrics.svg" width="50%" alt="GitHub Metrics" />
 </div>
 
 ---
 
-### 👨‍💻 Sobre Mim
-
-Hi, welcome to my profile!
-
-My name is Gabriel, and I'm a Systems Developer focused on building efficient, well-structured applications. I combine a solid foundation in **programming logic**, **relational database modeling**, and **software quality** to develop reliable and practical solutions.
-
-* 🎓 **Formação:** Sistemas de Informação (UNOESTE) | Análise e Desenvolvimento de Sistemas (SENAI)
-* 🚀 **Foco de Atuação:** Ciência de dados e DevOps
-* 🛠️ **Boas Práticas:** Versionamento com Git, escrita de código limpo e arquitetura de dados
-
----
-
-
-### Tech Stack & Ferramentas
-
-**Frontend**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="Tech Stack" />
-  <img src="https://cdn.simpleicons.org/ejs/B4CA65" width="48" height="48" alt="EJS" />
-</p>
-
-**Backend and test**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,nodejs,cypress" alt="Tech Stack" />
-</p>
-
-**Database and analysis**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,r,py" alt="Tech Stack" />
-</p>
-
-**DevOps**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github" alt="Tech Stack" />
-</p>
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img
-    src="./github-metrics.svg"
-    width="70%"
-    alt="GitHub Metrics"
-  />
-</div>
-
----
-### 🎯 Foco Atual & Aprendizado
+## 🎯 Current Focus & Learning
 
 ```javascript
 const gabriel = {
-  curso: "Sistemas de Informação (UNOESTE)",
-  estudandoAgora: ["Algoritmos", "Estruturas de Dados", "Ciência de dados"],
-  proximosPassos: ["R", "Pandas", "NumPy", "Power Bi", "AWS", "Cloud"],
-  interesses: ["Ciência de dados"]
+  course: "Information Systems (UNOESTE)",
+  currentlyLearning: [
+    "Algorithms",
+    "Data Structures",
+    "Software Engineering",
+    "Backend Development"
+  ],
+  nextSteps: [
+    "Advanced Node.js",
+    "Express.js",
+    "REST APIs",
+    "Software Architecture",
+    "Automated Testing",
+    "Docker",
+    "AWS",
+    "Cloud Computing"
+    "Java with Spring Boot"
+  ],
+  interests: [
+    "Backend Development",
+    "Software Engineering",
+    "System Architecture"
+  ]
 };
-
-
+```
